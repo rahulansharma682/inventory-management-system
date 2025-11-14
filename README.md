@@ -171,12 +171,6 @@ Inventory-Management-System/
 - Press Enter or click "Go"
 - Click "Clear" to show all products
 
-## Screenshots
-
-![Main-Interface](screenshots/main_interface.png)
-![Add-Product-Dialog](screenshots/add_product.png)
-![Low-Stock-View](screenshots/low_stock.png)
-
 ## Code Architecture
 
 ### Layered Architecture
@@ -199,33 +193,6 @@ The application includes comprehensive error handling:
 - Negative stock prevention
 - User-friendly error messages via message boxes
 
-## Future Enhancements
-
-Potential features for future versions:
-- Multi-user support with authentication
-- Product categories and tags
-- Barcode scanning support
-- Export to CSV/Excel
-- Import from CSV
-- Advanced reporting and analytics
-- Product images
-- Supplier management
-- Purchase order tracking
-- Email notifications for low stock
-
-## Contributing
-
-This is an academic portfolio project, but suggestions and improvements are welcome!
-
-## License
-
-This project is open source and available for educational purposes.
-
-## Author
-
-Academic Project - Extended from Database Management Systems course Mini Project
-Amrita Vishwa Vidyapeetham, 2021
-
 ## Troubleshooting
 
 ### Database Connection Issues
@@ -241,10 +208,3 @@ Amrita Vishwa Vidyapeetham, 2021
 - Verify Tkinter is installed (included with most Python installations)
 - On Linux, install: `sudo apt-get install python3-tk`
 
-## Support
-
-For issues or questions, please open an issue in the repository.
-
----
-
-**Note**: This application is designed for educational and portfolio demonstration purposes. For production use, consider adding authentication, logging, backup strategies, and additional security measures.
